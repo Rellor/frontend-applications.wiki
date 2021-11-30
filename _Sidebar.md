@@ -7,5 +7,5 @@
 **[Logboek](https://github.com/Rellor/frontend-applications/wiki/Logboek)**
 
 # 🔎 Research
-[Next.js](https://github.com/Rellor/frontend-applications/wiki/Next.js)
+[Next.js](https://github.com/Rellor/frontend-applications/wiki/Next.js)<br>
 [React](https://github.com/Rellor/frontend-applications/wiki/React)
