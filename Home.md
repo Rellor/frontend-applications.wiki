@@ -1,4 +1,4 @@
-![https://i.pinimg.com/originals/3b/d7/ac/3bd7ac63c9e5325929a58a3e6b6c8a74.gif](Dark souls)
+![Dark souls](https://i.pinimg.com/originals/3b/d7/ac/3bd7ac63c9e5325929a58a3e6b6c8a74.gif)
 
 # 🗂️ Project
 **[Home](https://github.com/Rellor/frontend-applications/wiki)**<br>
