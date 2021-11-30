@@ -1,6 +1,6 @@
 # 🗂️ Project
 **[Home](https://github.com/Rellor/frontend-applications/wiki)**<br>
-**Peer review<br>**
+**[Peer review](https://github.com/Rellor/frontend-applications/wiki/Peer-review)<br>**
 **[Rubric](https://github.com/Rellor/frontend-applications/wiki/Rubric)**
 
 # 📖 Logboek
