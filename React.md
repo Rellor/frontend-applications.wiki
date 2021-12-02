@@ -9,7 +9,8 @@ const Article = () => {
   return (
     <header>
       <h1>Grasparkiet</h1>
-      <p>De grasparkiet is een gezellige, kleine papegaaiachtige die erg populair is als huisdier. Grasparkieten kunnen goed tam worden.</p>
+      <p>De grasparkiet is een gezellige, kleine papegaaiachtige die erg populair is als huisdier. 
+      Grasparkieten kunnen goed tam worden.</p>
     </header>
   );
 };
