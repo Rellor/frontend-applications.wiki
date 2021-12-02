@@ -127,3 +127,51 @@ const ref = useD3(
     >
      )
 ```
+
+## Dag 7: 30/11/2021
+
+### Wat heb ik gedaan?
+Bezig geweest met het werkend krijgen van de filters die horen bij mijn datavisualisatie. Verder nog bezig geweest met het tabje react, home en Next.js bezig geweest in de wiki.
+
+### Hoe is het gegaan?
+Vandaag was niet de beste dag helaas. Niet veel motivatie gehad omdat ik erg moe was. Morgen ga ik er weer tegenaan!
+
+### Stukje(s) code:
+```javascript
+//helaas kan ik nog geen werkend stukje code laten zien...
+```
+
+## Dag 8: 1/12/2021
+
+### Wat heb ik gedaan?
+Bezig geweest met het werkend krijgen van de filters die horen bij mijn datavisualisatie en weer verder gegaan met de wiki. Ook heb ik mijn logboek weer een beetje bijgewerkt.
+
+### Hoe is het gegaan?
+Erg goed! Met hulp van de docent zijn de filters nu werkend! Ook staat al mijn data nu in de provider om data gescheiden te houden van werking. OOk gaat de wiki nu de goede kant op.
+
+### Stukje(s) code:
+```javascript
+//een useEffect gebruiken die checked of de checkbox is aangevinkt. Vervolgens filterd de data op basis van amount wanneer de checkbox aangeklikt is.
+  useEffect(() => {
+    console.log(data, checked);
+    if (!data) return;
+    setWords(
+      data
+        .filter((d) => (checked ? d.amount > 20 : true))
+        .map((d) => ({ ...d, text: d.word, size: d.amount }))
+    );
+  }, [data, checked]);
+```
+
+## Dag 9: 2/12/2021
+
+### Wat heb ik gedaan?
+Wiki, Peer review en de laatste lootjes
+
+### Hoe is het gegaan?
+Het gaat goed vandaag. Ik heb nog een hoop kunnen leren van Tom over wat ik nog kon verbeteren en ik ben daar ook druk mee bezig geweest!
+
+### Stukje(s) code:
+```javascript
+//helaas kan ik nog geen werkend stukje code laten zien...
+```
