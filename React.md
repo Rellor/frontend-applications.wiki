@@ -15,3 +15,15 @@ const Article = () => {
   );
 };
 ```
+
+## Props
+
+Props zijn properties die je mee kan geven om data mee te laten zien. In het voorbeeld die je hier zit is een prop gemaakt. Deze prop pakt de name van de  name die meegegeven word. Vervolgens kan je in het element name= meegeven met de naam die erbij moet komen.
+
+```javascript
+function Welcome(props) {
+  return <h1>Hello, {props.name}</h1>;
+}
+
+const element = <Welcome name="Sara" />;
+```
