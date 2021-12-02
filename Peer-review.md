@@ -1,7 +1,5 @@
 ## Tom van den Berg
 
-### Ontvangen:
-
 ### Gegeven:
 **Code:**<br>
 De code / structuur ziet er erg netjes uit! Wat je eventueel nog zou kunnen doen is comments toevoegen maar verder heb ik er niks over te zeggen. Lekker bezig!
@@ -26,3 +24,6 @@ Je zou eventueel nog een aparte page aan kunnen maken op je wiki waarin je je co
 
 **Description:**<br>
 Je zou bij je github description nog even wat meer informatie kunnen geven over wat er allemaal in je project gedaan word naast dat je react en d3 gebruikt
+
+### Ontvangen:
+De ontvangen feedback is te vinden bij het [issues](https://github.com/Rellor/frontend-applications/issues) tabje
