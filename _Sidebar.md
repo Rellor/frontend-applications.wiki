@@ -3,6 +3,7 @@
 **[Peer review](https://github.com/Rellor/frontend-applications/wiki/Peer-review)<br>**
 **[Rubric](https://github.com/Rellor/frontend-applications/wiki/Rubric)**<br>
 **[Concept](https://github.com/Rellor/frontend-applications/wiki/Concept)**
+**[Data](https://github.com/Rellor/frontend-applications/wiki/Data)**
 
 # 📖 Logboek
 **[Logboek](https://github.com/Rellor/frontend-applications/wiki/Logboek)**
